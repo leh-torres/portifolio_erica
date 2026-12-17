@@ -149,17 +149,6 @@ const projectsData = [
         ]
     },
     {
-        id: 12,
-        name: 'Projeto Deyn',
-        category: 'Projetos Executivos',
-        year: '2024',
-        thumbnail: 'imagens/PROJETO_DEYN_NOVO.jpg',
-        description: 'Este projeto refere-se ao desenvolvimento de um projeto executivo residencial elaborado no software AutoCAD durante o estágio, contemplando a produção completa da documentação técnica necessária para a execução da obra, conforme apresentado no material do projeto. O trabalho envolveu a elaboração das plantas arquitetônicas, cortes, fachada, planta de cobertura, planta de situação, contagem, definição de níveis, especificação de esquadrias e organização das pranchas técnicas, seguindo padrões profissionais e normativos. A maior parte do projeto técnico foi desenvolvida de forma autônoma, demonstrando domínio do processo de detalhamento e responsabilidade na organização das informações. A planta hidrossanitária foi desenvolvida por uma engenheira colaboradora do escritório, sendo posteriormente integrada ao conjunto técnico por meio da compatibilização com a planta arquitetônica elaborada. Esse processo possibilitou o contato direto com o trabalho multidisciplinar, reforçando a importância da colaboração entre as áreas e da correta sobreposição e organização dos projetos complementares. Essa experiência contribuiu para o aprimoramento das habilidades em desenho técnico, compatibilização de projetos, organização de arquivos e desenvolvimento de documentação executiva voltada às exigências do mercado profissional.',
-        images: [
-            'imagens/PROJETO_DEYN_NOVO.jpg',
-        ]
-    },
-    {
         id: 13,
         name: 'Detalhamentos',
         category: 'Projetos do estágio',
@@ -172,6 +161,148 @@ const projectsData = [
            'imagens/EXECUTIVO_FAVO DE MEL_sem dados_d1_page-0002.jpg',
            'imagens/DET_BANHEIRO 03_QUARTO_sem dados_d2_page-0001.jpg',
            'imagens/DET_BANHEIRO 03_QUARTO_sem dados_d2_page-0002.jpg',
+        ]
+    },
+    {
+        id: 14,
+        name: 'Opará — Edifício Vertical',
+        category: 'Projeto Arquitetônico',
+        year: '2026',
+        thumbnail: 'imagens/novos_projetos/edificio_vertical.jpg',
+        description: `O Opará é um projeto acadêmico desenvolvido no âmbito da disciplina de Projeto de Arquitetura III, em parceria com uma colega da faculdade. A proposta consiste no desenvolvimento de um edifício vertical de uso misto, integrando espaços comerciais e residenciais em uma mesma edificação, buscando conciliar funcionalidade, estética e conforto.
+
+A concepção arquitetônica tem como inspiração o Rio São Francisco, referência que se manifesta na composição das formas, nos movimentos da fachada e na identidade visual do empreendimento. A proposta explora elementos como painéis ripados, revestimentos, superfícies envidraçadas e linhas orgânicas, construindo uma identidade contemporânea e marcante.
+
+O edifício contempla espaços comerciais, unidades habitacionais de diferentes tipologias e áreas de convivência e lazer, incluindo uma cobertura com piscina de borda infinita e espaços de permanência. Cada ambiente foi pensado para proporcionar praticidade, integração e qualidade espacial aos usuários.
+
+O desenvolvimento do trabalho envolveu estudos de implantação, organização dos pavimentos, setorização, composição de fachadas, detalhamento arquitetônico e representação tridimensional, permitindo explorar diferentes etapas do processo de concepção de um edifício vertical de uso misto.`,
+        pdfFile: 'pdfs/projeto_iii_edificio_vertical.pdf',
+        images: [
+            'imagens/novos_projetos/edificio_vertical/pagina-01.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-02.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-03.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-04.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-05.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-06.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-07.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-08.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-09.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-10.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-11.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-12.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-13.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-14.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-15.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-16.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-17.jpg',
+            'imagens/novos_projetos/edificio_vertical/pagina-18.jpg',
+        ]
+    },
+    {
+        id: 15,
+        name: 'Sala de Estar e Jantar — Casa E&E',
+        category: 'Detalhamento de Interiores',
+        year: '2026',
+        thumbnail: 'imagens/novos_projetos/sala_estar.jpg',
+        description: 'Caderno de detalhamentos de interiores para a sala de estar e jantar da Casa E&E, com pranchas técnicas e escalas indicadas no material.',
+        pdfFile: 'pdfs/detalhes_sala_estar_jantar_casa_ee.pdf',
+        images: [
+            'imagens/novos_projetos/sala_estar_jantar/pagina-01.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-02.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-03.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-04.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-05.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-06.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-07.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-08.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-09.jpg',
+            'imagens/novos_projetos/sala_estar_jantar/pagina-10.jpg',
+        ]
+    },
+    {
+        id: 16,
+        name: 'Cozinha — Casa P&F',
+        category: 'Detalhamento de Interiores',
+        year: '2026',
+        thumbnail: 'imagens/novos_projetos/cozinha.jpg',
+        description: 'Caderno técnico de detalhamento de interiores da cozinha da Casa P&F, organizado em pranchas com escalas indicadas no documento.',
+        pdfFile: 'pdfs/detalhes_cozinha_casa_pf.pdf',
+        images: [
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-01.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-02.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-03.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-04.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-05.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-06.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-07.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-08.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-09.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-10.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-11.jpg',
+            'imagens/novos_projetos/cozinha_casa_pf/pagina-12.jpg',
+        ]
+    },
+    {
+        id: 17,
+        name: 'Suíte Master — Casa E&E',
+        category: 'Detalhamento de Interiores',
+        year: '2026',
+        thumbnail: 'imagens/novos_projetos/suite_master.jpg',
+        description: 'Caderno técnico de detalhamento de interiores da suíte master da Casa E&E, com pranchas e escalas indicadas no documento.',
+        pdfFile: 'pdfs/detalhes_suite_master_casa_ee.pdf',
+        images: [
+            'imagens/novos_projetos/suite_master/pagina-01.jpg',
+            'imagens/novos_projetos/suite_master/pagina-02.jpg',
+            'imagens/novos_projetos/suite_master/pagina-03.jpg',
+            'imagens/novos_projetos/suite_master/pagina-04.jpg',
+            'imagens/novos_projetos/suite_master/pagina-05.jpg',
+            'imagens/novos_projetos/suite_master/pagina-06.jpg',
+            'imagens/novos_projetos/suite_master/pagina-07.jpg',
+            'imagens/novos_projetos/suite_master/pagina-08.jpg',
+            'imagens/novos_projetos/suite_master/pagina-09.jpg',
+            'imagens/novos_projetos/suite_master/pagina-10.jpg',
+            'imagens/novos_projetos/suite_master/pagina-11.jpg',
+            'imagens/novos_projetos/suite_master/pagina-12.jpg',
+            'imagens/novos_projetos/suite_master/pagina-13.jpg',
+            'imagens/novos_projetos/suite_master/pagina-14.jpg',
+            'imagens/novos_projetos/suite_master/pagina-15.jpg',
+            'imagens/novos_projetos/suite_master/pagina-16.jpg',
+            'imagens/novos_projetos/suite_master/pagina-17.jpg',
+            'imagens/novos_projetos/suite_master/pagina-18.jpg',
+            'imagens/novos_projetos/suite_master/pagina-19.jpg',
+            'imagens/novos_projetos/suite_master/pagina-20.jpg',
+            'imagens/novos_projetos/suite_master/pagina-21.jpg',
+            'imagens/novos_projetos/suite_master/pagina-22.jpg',
+            'imagens/novos_projetos/suite_master/pagina-23.jpg',
+            'imagens/novos_projetos/suite_master/pagina-24.jpg',
+            'imagens/novos_projetos/suite_master/pagina-25.jpg',
+        ]
+    },
+    {
+        id: 18,
+        name: 'Quarto do Dante',
+        category: 'Detalhamento de Interiores',
+        year: '2026',
+        thumbnail: 'imagens/novos_projetos/quarto_dante.jpg',
+        description: `O Quarto do Dante é um projeto autoral de interiores, desenvolvido de forma independente para o filho de um familiar. A proposta consistiu na criação de um ambiente infantil acolhedor, funcional e delicado, pensado para atender às necessidades da criança e proporcionar conforto aos momentos de cuidado e descanso.
+
+O projeto foi modelado integralmente do zero, desde a organização do layout até a definição dos materiais, revestimentos, mobiliários e elementos decorativos. A composição combina tons suaves de azul e neutros, papel de parede listrado, molduras em boiserie e detalhes amadeirados, criando uma atmosfera leve e atemporal.
+
+Um dos principais destaques do trabalho foi o desenvolvimento do detalhamento técnico de marcenaria, contemplando peças personalizadas, dimensões, acabamentos, iluminação em LED e especificações necessárias para a execução dos móveis.
+
+Além da concepção e representação tridimensional, o projeto teve a oportunidade de sair do papel e ser efetivamente executado. O resultado construído seguiu fielmente a proposta apresentada, tornando possível acompanhar a transformação do projeto virtual em um ambiente real.
+
+Mais do que um exercício de criação, esse trabalho representou uma experiência prática de desenvolvimento de interiores, detalhamento e materialização de um projeto autoral.`,
+        pdfFile: 'pdfs/detalhamento_quarto_dante.pdf',
+        images: [
+            'imagens/novos_projetos/quarto_dante/pagina-1.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-2.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-3.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-4.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-5.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-6.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-7.jpg',
+            'imagens/novos_projetos/quarto_dante/pagina-8.jpg',
         ]
     }
 ];

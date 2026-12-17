@@ -297,6 +297,11 @@ function initPortfolio() {
             const media = document.createElement('div');
             media.className = 'project-card__media';
 
+            const coverLink = document.createElement('a');
+            coverLink.className = 'project-card__cover-link';
+            coverLink.href = `project.html?id=${project.id}`;
+            coverLink.setAttribute('aria-label', `Abrir projeto: ${project.name}`);
+
             const img = document.createElement('img');
             img.src = project.thumbnail;
             img.alt = `${project.name} — imagem de capa`;
@@ -305,6 +310,7 @@ function initPortfolio() {
             img.decoding = 'async';
 
             media.appendChild(img);
+            coverLink.appendChild(media);
 
             const body = document.createElement('div');
             body.className = 'project-card__body';
@@ -315,7 +321,7 @@ function initPortfolio() {
                 <a href="project.html?id=${project.id}" class="project-card__btn btn btn--text">Ver projeto</a>
             `;
 
-            card.appendChild(media);
+            card.appendChild(coverLink);
             card.appendChild(body);
             grid.appendChild(card);
         });

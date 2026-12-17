@@ -23,36 +23,13 @@ function loadProject(projectId) {
     document.getElementById('projectTitle').textContent = currentProject.name;
     document.getElementById('projectCategory').textContent = currentProject.category;
     document.getElementById('projectYear').textContent = currentProject.year;
-    document.getElementById('projectDescription').textContent = currentProject.description;
-    
-    // Carregar links de download
-    const downloadPdfLink = document.getElementById('downloadPdfLink');
-    const downloadZipLink = document.getElementById('downloadZipLink');
-    const externalLink = document.getElementById('externalLink');
-    
-    // Mostrar/ocultar botão PDF
-    if (currentProject.pdfFile) {
-        downloadPdfLink.href = currentProject.pdfFile;
-        downloadPdfLink.style.display = 'inline-flex';
-    } else {
-        downloadPdfLink.style.display = 'none';
-    }
-    
-    // Mostrar/ocultar botão ZIP
-    if (currentProject.zipFile) {
-        downloadZipLink.href = currentProject.zipFile;
-        downloadZipLink.style.display = 'inline-flex';
-    } else {
-        downloadZipLink.style.display = 'none';
-    }
-    
-    // Mostrar/ocultar botão Link Externo
-    if (currentProject.externalLink) {
-        externalLink.href = currentProject.externalLink;
-        externalLink.style.display = 'inline-flex';
-    } else {
-        externalLink.style.display = 'none';
-    }
+    const description = document.getElementById('projectDescription');
+    description.replaceChildren();
+    currentProject.description.split(/\n\s*\n/).forEach((paragraph) => {
+        const element = document.createElement('p');
+        element.textContent = paragraph.trim();
+        description.appendChild(element);
+    });
     
     const projectImages = document.getElementById('projectImages');
     currentProject.images.forEach((imageSrc, index) => {
